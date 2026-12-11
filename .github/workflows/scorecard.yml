@@ -17,7 +17,7 @@ concurrency:
 jobs:
   scorecard:
     # yamllint disable rule:line-length
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-scorecard.yml@0bc0ba4805b392c8aebd675c57868e958563d2d5 # main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-scorecard.yml@ed8f9e5f729c9093656b2c618b070782b2bd6736 # main
     # yamllint enable rule:line-length
     permissions:
       security-events: write
