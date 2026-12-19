@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   release:
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-release.yml@0bc0ba4805b392c8aebd675c57868e958563d2d5 # main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-release.yml@91d9e4d0bec77c0f42ebfe2fd3c1782eeb59adae # main
     permissions:
       contents: write
       id-token: write
